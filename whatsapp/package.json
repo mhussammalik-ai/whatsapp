@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-style-clone",
+  "version": "1.0.0",
+  "description": "Legal WhatsApp-style web chat clone",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "mongoose": "^8.0.0"
+  }
+}

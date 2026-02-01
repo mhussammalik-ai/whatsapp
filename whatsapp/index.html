@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WhatsApp Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="sidebar">
+    <h2>Chats</h2>
+    <div class="chat-item pinned active" onclick="openChat('General',this)">
+      General <span class="status" id="General-status">offline</span>
+      <span class="unread" id="General-unread"></span>
+    </div>
+    <div class="chat-item" onclick="openChat('Group',this)">
+      Group <span class="status" id="Group-status">offline</span>
+      <span class="unread" id="Group-unread"></span>
+    </div>
+  </div>
+
+  <div class="chat">
+    <div class="chat-header" id="chatName">General</div>
+    <div class="messages" id="messages"></div>
+    <div id="typing"></div>
+
+    <div class="input">
+      <input id="msg" placeholder="Type a message..." oninput="typing()">
+      <button onclick="send()">Send</button>
+      <button onclick="addEmoji('😊')">😊</button>
+      <button onclick="addEmoji('😂')">😂</button>
+      <button onclick="addMedia()">📎</button>
+      <button onclick="call()">📞</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
